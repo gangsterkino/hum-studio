@@ -1,0 +1,607 @@
+# From CHiAKi 1.8.1 dsdict-zh.yaml and phonemes.json. See https://chiaki.ch/character/chiaki#chiaki-terms
+a 130:a:v
+ai 92:ai:v
+an 130:a:v 440:N:n
+ang 130:a:v 459:ng:n
+ao 441:ao:v
+ba 442:b:c 130:a:v
+bai 442:b:c 92:ai:v
+ban 442:b:c 130:a:v 440:N:n
+bang 442:b:c 130:a:v 459:ng:n
+bao 442:b:c 441:ao:v
+be 442:b:c 91:e:v
+bei 442:b:c 100:ei:v
+ben 442:b:c 91:e:v 440:N:n
+beng 442:b:c 91:e:v 459:ng:n
+ber 442:b:c 446:er:v
+bi 442:b:c 103:i:v
+bia 442:b:c 450:ia:v
+bian 442:b:c 449:iE:v 440:N:n
+biang 442:b:c 450:ia:v 459:ng:n
+biao 442:b:c 450:ia:v 414:U:v
+bie 442:b:c 449:iE:v
+bin 442:b:c 103:i:v 440:N:n
+bing 442:b:c 103:i:v 459:ng:n
+biong 442:b:c 451:io:v 459:ng:n
+biu 442:b:c 451:io:v 414:U:v
+bo 442:b:c 460:o:v
+bong 442:b:c 460:o:v 459:ng:n
+bou 442:b:c 109:ou:v
+bu 442:b:c 156:u:v
+bua 442:b:c 467:ua:v
+buai 442:b:c 467:ua:v 415:I:v
+buan 442:b:c 467:ua:v 440:N:n
+buang 442:b:c 467:ua:v 459:ng:n
+bui 442:b:c 466:uE:v 121:y:c
+bun 442:b:c 468:ue:v 440:N:n
+bv 442:b:c 183:v:v
+bve 442:b:c 470:vE:v
+ca 443:c:c 130:a:v
+cai 443:c:c 92:ai:v
+can 443:c:c 130:a:v 440:N:n
+cang 443:c:c 130:a:v 459:ng:n
+cao 443:c:c 441:ao:v
+ce 443:c:c 91:e:v
+cei 443:c:c 100:ei:v
+cen 443:c:c 91:e:v 440:N:n
+ceng 443:c:c 91:e:v 459:ng:n
+cer 443:c:c 446:er:v
+cher 444:ch:c 446:er:v
+con 443:c:c 460:o:v 440:N:n
+cong 443:c:c 460:o:v 459:ng:n
+cha 444:ch:c 130:a:v
+chai 444:ch:c 92:ai:v
+chan 444:ch:c 130:a:v 440:N:n
+chang 444:ch:c 130:a:v 459:ng:n
+chao 444:ch:c 441:ao:v
+che 444:ch:c 91:e:v
+chei 444:ch:c 100:ei:v
+chen 444:ch:c 91:e:v 440:N:n
+cheng 444:ch:c 91:e:v 459:ng:n
+chi 444:ch:c 452:ir:v
+chong 444:ch:c 460:o:v 459:ng:n
+chou 444:ch:c 109:ou:v
+chu 444:ch:c 156:u:v
+chua 444:ch:c 467:ua:v
+chuai 444:ch:c 467:ua:v 415:I:v
+chuan 444:ch:c 467:ua:v 440:N:n
+chuang 444:ch:c 467:ua:v 459:ng:n
+chui 444:ch:c 466:uE:v 121:y:c
+chun 444:ch:c 468:ue:v 440:N:n
+chuo 444:ch:c 469:uo:v
+chv 444:ch:c 183:v:v
+chyi 444:ch:c 103:i:v
+ci 443:c:c 453:iz:v
+cou 443:c:c 109:ou:v
+cu 443:c:c 156:u:v
+cua 443:c:c 467:ua:v
+cuai 443:c:c 467:ua:v 415:I:v
+cuan 443:c:c 467:ua:v 440:N:n
+cuang 443:c:c 467:ua:v 459:ng:n
+cui 443:c:c 466:uE:v 121:y:c
+cun 443:c:c 468:ue:v 440:N:n
+cuo 443:c:c 469:uo:v
+cv 443:c:c 183:v:v
+cyi 443:c:c 103:i:v
+da 445:d:c 130:a:v
+dai 445:d:c 92:ai:v
+dan 445:d:c 130:a:v 440:N:n
+dang 445:d:c 130:a:v 459:ng:n
+dao 445:d:c 441:ao:v
+de 445:d:c 91:e:v
+dei 445:d:c 100:ei:v
+den 445:d:c 91:e:v 440:N:n
+deng 445:d:c 91:e:v 459:ng:n
+der 445:d:c 446:er:v
+di 445:d:c 103:i:v
+dia 445:d:c 450:ia:v
+dian 445:d:c 449:iE:v 440:N:n
+diang 445:d:c 450:ia:v 459:ng:n
+diao 445:d:c 450:ia:v 414:U:v
+die 445:d:c 449:iE:v
+din 445:d:c 103:i:v 440:N:n
+ding 445:d:c 103:i:v 459:ng:n
+diong 445:d:c 451:io:v 459:ng:n
+diu 445:d:c 451:io:v 414:U:v
+dong 445:d:c 460:o:v 459:ng:n
+dou 445:d:c 109:ou:v
+du 445:d:c 156:u:v
+dua 445:d:c 467:ua:v
+duai 445:d:c 467:ua:v 415:I:v
+duan 445:d:c 467:ua:v 440:N:n
+duang 445:d:c 467:ua:v 459:ng:n
+dui 445:d:c 466:uE:v 121:y:c
+dun 445:d:c 468:ue:v 440:N:n
+duo 445:d:c 469:uo:v
+dv 445:d:c 183:v:v
+dve 445:d:c 470:vE:v
+e 91:e:v
+ei 100:ei:v
+en 91:e:v 440:N:n
+eng 91:e:v 459:ng:n
+er 446:er:v
+fa 51:f:c 130:a:v
+fai 51:f:c 92:ai:v
+fan 51:f:c 130:a:v 440:N:n
+fang 51:f:c 130:a:v 459:ng:n
+fao 51:f:c 441:ao:v
+fe 51:f:c 91:e:v
+fei 51:f:c 100:ei:v
+fen 51:f:c 91:e:v 440:N:n
+feng 51:f:c 91:e:v 459:ng:n
+fer 51:f:c 446:er:v
+fi 51:f:c 103:i:v
+fia 51:f:c 450:ia:v
+fian 51:f:c 449:iE:v 440:N:n
+fiang 51:f:c 450:ia:v 459:ng:n
+fiao 51:f:c 450:ia:v 414:U:v
+fie 51:f:c 449:iE:v
+fin 51:f:c 103:i:v 440:N:n
+fing 51:f:c 103:i:v 459:ng:n
+fiong 51:f:c 451:io:v 459:ng:n
+fiu 51:f:c 451:io:v 414:U:v
+fo 51:f:c 460:o:v
+fong 51:f:c 460:o:v 459:ng:n
+fou 51:f:c 109:ou:v
+fu 51:f:c 156:u:v
+fua 51:f:c 467:ua:v
+fuai 51:f:c 467:ua:v 415:I:v
+fuan 51:f:c 467:ua:v 440:N:n
+fuang 51:f:c 467:ua:v 459:ng:n
+fui 51:f:c 466:uE:v 121:y:c
+fun 51:f:c 468:ue:v 440:N:n
+fv 51:f:c 183:v:v
+fve 51:f:c 470:vE:v
+ga 447:g:c 130:a:v
+gai 447:g:c 92:ai:v
+gan 447:g:c 130:a:v 440:N:n
+gang 447:g:c 130:a:v 459:ng:n
+gao 447:g:c 441:ao:v
+ge 447:g:c 91:e:v
+gei 447:g:c 100:ei:v
+gen 447:g:c 91:e:v 440:N:n
+geng 447:g:c 91:e:v 459:ng:n
+ger 447:g:c 446:er:v
+gi 447:g:c 103:i:v
+gia 447:g:c 450:ia:v
+gian 447:g:c 450:ia:v 440:N:n
+giang 447:g:c 450:ia:v 459:ng:n
+giao 447:g:c 450:ia:v 414:U:v
+gie 447:g:c 449:iE:v
+gin 447:g:c 103:i:v 440:N:n
+ging 447:g:c 103:i:v 459:ng:n
+giong 447:g:c 451:io:v 459:ng:n
+giu 447:g:c 451:io:v 414:U:v
+gong 447:g:c 460:o:v 459:ng:n
+gou 447:g:c 109:ou:v
+gu 447:g:c 156:u:v
+gua 447:g:c 467:ua:v
+guai 447:g:c 467:ua:v 415:I:v
+guan 447:g:c 467:ua:v 440:N:n
+guang 447:g:c 467:ua:v 459:ng:n
+gui 447:g:c 466:uE:v 121:y:c
+gun 447:g:c 468:ue:v 440:N:n
+guo 447:g:c 469:uo:v
+gv 447:g:c 183:v:v
+gve 447:g:c 470:vE:v
+ha 448:h:c 130:a:v
+hai 448:h:c 92:ai:v
+han 448:h:c 130:a:v 440:N:n
+hang 448:h:c 130:a:v 459:ng:n
+hao 448:h:c 441:ao:v
+he 448:h:c 91:e:v
+hei 448:h:c 100:ei:v
+hen 448:h:c 91:e:v 440:N:n
+heng 448:h:c 91:e:v 459:ng:n
+hm 448:h:c 457:m:c
+her 448:h:c 446:er:v
+hi 448:h:c 103:i:v
+hia 448:h:c 450:ia:v
+hian 448:h:c 449:iE:v 440:N:n
+hiang 448:h:c 450:ia:v 459:ng:n
+hiao 448:h:c 450:ia:v 414:U:v
+hie 448:h:c 449:iE:v
+hin 448:h:c 103:i:v 440:N:n
+hing 448:h:c 103:i:v 459:ng:n
+hiong 448:h:c 451:io:v 459:ng:n
+hiu 448:h:c 451:io:v 414:U:v
+hong 448:h:c 460:o:v 459:ng:n
+hou 448:h:c 109:ou:v
+hu 448:h:c 156:u:v
+hua 448:h:c 467:ua:v
+huai 448:h:c 467:ua:v 415:I:v
+huan 448:h:c 467:ua:v 440:N:n
+huang 448:h:c 467:ua:v 459:ng:n
+hui 448:h:c 466:uE:v 121:y:c
+hun 448:h:c 468:ue:v 440:N:n
+huo 448:h:c 469:uo:v
+hv 448:h:c 183:v:v
+hve 448:h:c 470:vE:v
+ji 454:j:c 103:i:v
+jia 454:j:c 450:ia:v
+jian 454:j:c 449:iE:v 440:N:n
+jiang 454:j:c 450:ia:v 459:ng:n
+jiao 454:j:c 450:ia:v 414:U:v
+jie 454:j:c 449:iE:v
+jin 454:j:c 103:i:v 440:N:n
+jing 454:j:c 103:i:v 459:ng:n
+jiong 454:j:c 451:io:v 459:ng:n
+jiu 454:j:c 451:io:v 414:U:v
+ju 454:j:c 183:v:v
+juan 454:j:c 470:vE:v 440:N:n
+jue 454:j:c 470:vE:v
+jun 454:j:c 183:v:v 440:N:n
+ka 455:k:c 130:a:v
+kai 455:k:c 92:ai:v
+kan 455:k:c 130:a:v 440:N:n
+kang 455:k:c 130:a:v 459:ng:n
+kao 455:k:c 441:ao:v
+ke 455:k:c 91:e:v
+kei 455:k:c 100:ei:v
+ken 455:k:c 91:e:v 440:N:n
+keng 455:k:c 91:e:v 459:ng:n
+ker 455:k:c 446:er:v
+ki 455:k:c 103:i:v
+kia 455:k:c 450:ia:v
+kian 455:k:c 449:iE:v 440:N:n
+kiang 455:k:c 450:ia:v 459:ng:n
+kiao 455:k:c 450:ia:v 414:U:v
+kie 455:k:c 449:iE:v
+kin 455:k:c 103:i:v 440:N:n
+king 455:k:c 103:i:v 459:ng:n
+kiong 455:k:c 451:io:v 459:ng:n
+kiu 455:k:c 451:io:v 414:U:v
+kong 455:k:c 460:o:v 459:ng:n
+kou 455:k:c 109:ou:v
+ku 455:k:c 156:u:v
+kua 455:k:c 467:ua:v
+kuai 455:k:c 467:ua:v 415:I:v
+kuan 455:k:c 467:ua:v 440:N:n
+kuang 455:k:c 467:ua:v 459:ng:n
+kui 455:k:c 466:uE:v 121:y:c
+kun 455:k:c 468:ue:v 440:N:n
+kuo 455:k:c 469:uo:v
+kv 455:k:c 183:v:v
+kve 455:k:c 470:vE:v
+la 456:l:c 130:a:v
+lai 456:l:c 92:ai:v
+lan 456:l:c 130:a:v 440:N:n
+lang 456:l:c 130:a:v 459:ng:n
+lao 456:l:c 441:ao:v
+le 456:l:c 91:e:v
+lei 456:l:c 100:ei:v
+len 456:l:c 91:e:v 440:N:n
+leng 456:l:c 91:e:v 440:N:n
+ler 456:l:c 446:er:v
+li 456:l:c 103:i:v
+lia 456:l:c 450:ia:v
+lian 456:l:c 449:iE:v 440:N:n
+liang 456:l:c 450:ia:v 459:ng:n
+liao 456:l:c 450:ia:v 414:U:v
+lie 456:l:c 449:iE:v
+lin 456:l:c 103:i:v 440:N:n
+ling 456:l:c 103:i:v 459:ng:n
+liong 456:l:c 451:io:v 459:ng:n
+liu 456:l:c 451:io:v 414:U:v
+lo 456:l:c 460:o:v
+long 456:l:c 460:o:v 459:ng:n
+lou 456:l:c 109:ou:v
+lu 456:l:c 156:u:v
+lua 456:l:c 467:ua:v
+luai 456:l:c 467:ua:v 415:I:v
+luan 456:l:c 467:ua:v 440:N:n
+luang 456:l:c 467:ua:v 459:ng:n
+lui 456:l:c 466:uE:v 121:y:c
+lun 456:l:c 468:ue:v 440:N:n
+luo 456:l:c 469:uo:v
+lv 456:l:c 183:v:v
+lve 456:l:c 470:vE:v
+m 457:m:c
+ma 457:m:c 130:a:v
+mai 457:m:c 92:ai:v
+man 457:m:c 130:a:v 440:N:n
+mang 457:m:c 130:a:v 459:ng:n
+mao 457:m:c 441:ao:v
+me 457:m:c 91:e:v
+mei 457:m:c 100:ei:v
+men 457:m:c 91:e:v 440:N:n
+meng 457:m:c 91:e:v 459:ng:n
+mer 457:m:c 446:er:v
+mi 457:m:c 103:i:v
+mia 457:m:c 450:ia:v
+mian 457:m:c 449:iE:v 440:N:n
+miang 457:m:c 450:ia:v 459:ng:n
+miao 457:m:c 450:ia:v 414:U:v
+mie 457:m:c 449:iE:v
+min 457:m:c 103:i:v 440:N:n
+ming 457:m:c 103:i:v 459:ng:n
+miong 457:m:c 451:io:v 459:ng:n
+miu 457:m:c 451:io:v 414:U:v
+mo 457:m:c 460:o:v
+mong 457:m:c 460:o:v 459:ng:n
+mou 457:m:c 109:ou:v
+mu 457:m:c 156:u:v
+mua 457:m:c 467:ua:v
+muai 457:m:c 467:ua:v 415:I:v
+muan 457:m:c 467:ua:v 440:N:n
+muang 457:m:c 467:ua:v 459:ng:n
+mui 457:m:c 466:uE:v 121:y:c
+mun 457:m:c 468:ue:v 440:N:n
+mv 457:m:c 183:v:v
+mve 457:m:c 470:vE:v
+n 91:e:v 440:N:n
+na 458:n:c 130:a:v
+nai 458:n:c 92:ai:v
+nan 458:n:c 130:a:v 440:N:n
+nang 458:n:c 130:a:v 459:ng:n
+nao 458:n:c 441:ao:v
+ne 458:n:c 91:e:v
+nei 458:n:c 100:ei:v
+nen 458:n:c 91:e:v 440:N:n
+neng 458:n:c 91:e:v 459:ng:n
+ner 458:n:c 446:er:v
+ni 458:n:c 103:i:v
+nia 458:n:c 450:ia:v
+nian 458:n:c 449:iE:v 440:N:n
+niang 458:n:c 450:ia:v 459:ng:n
+niao 458:n:c 450:ia:v 414:U:v
+nie 458:n:c 449:iE:v
+nin 458:n:c 103:i:v 440:N:n
+ning 458:n:c 103:i:v 459:ng:n
+niong 458:n:c 451:io:v 459:ng:n
+niu 458:n:c 451:io:v 414:U:v
+nong 458:n:c 460:o:v 459:ng:n
+nou 458:n:c 109:ou:v
+nu 458:n:c 156:u:v
+nua 458:n:c 467:ua:v
+nuai 458:n:c 467:ua:v 415:I:v
+nuan 458:n:c 467:ua:v 440:N:n
+nuang 458:n:c 467:ua:v 459:ng:n
+nui 458:n:c 466:uE:v 121:y:c
+nun 458:n:c 468:ue:v 440:N:n
+nuo 458:n:c 469:uo:v
+nv 458:n:c 183:v:v
+nve 458:n:c 470:vE:v
+o 460:o:v
+ong 460:o:v 459:ng:n
+ou 109:ou:v
+pa 461:p:c 130:a:v
+pai 461:p:c 92:ai:v
+pan 461:p:c 130:a:v 440:N:n
+pang 461:p:c 130:a:v 459:ng:n
+pao 461:p:c 441:ao:v
+pe 461:p:c 91:e:v
+pei 461:p:c 100:ei:v
+pen 461:p:c 91:e:v 440:N:n
+peng 461:p:c 91:e:v 459:ng:n
+per 461:p:c 446:er:v
+pi 461:p:c 103:i:v
+pia 461:p:c 450:ia:v
+pian 461:p:c 449:iE:v 440:N:n
+piang 461:p:c 450:ia:v 459:ng:n
+piao 461:p:c 450:ia:v 414:U:v
+pie 461:p:c 449:iE:v
+pin 461:p:c 103:i:v 440:N:n
+ping 461:p:c 103:i:v 459:ng:n
+piong 461:p:c 451:io:v 459:ng:n
+piu 461:p:c 451:io:v 414:U:v
+po 461:p:c 460:o:v
+pong 461:p:c 460:o:v 459:ng:n
+pou 461:p:c 109:ou:v
+pu 461:p:c 156:u:v
+pua 461:p:c 467:ua:v
+puai 461:p:c 467:ua:v 415:I:v
+puan 461:p:c 467:ua:v 440:N:n
+puang 461:p:c 467:ua:v 459:ng:n
+pui 461:p:c 466:uE:v 121:y:c
+pun 461:p:c 468:ue:v 440:N:n
+pv 461:p:c 183:v:v
+pve 461:p:c 470:vE:v
+qi 462:q:c 103:i:v
+qia 462:q:c 450:ia:v
+qian 462:q:c 449:iE:v 440:N:n
+qiang 462:q:c 450:ia:v 459:ng:n
+qiao 462:q:c 450:ia:v 414:U:v
+qie 462:q:c 449:iE:v
+qin 462:q:c 103:i:v 440:N:n
+qing 462:q:c 103:i:v 459:ng:n
+qiong 462:q:c 451:io:v 459:ng:n
+qiu 462:q:c 451:io:v 414:U:v
+qu 462:q:c 183:v:v
+quan 462:q:c 470:vE:v 440:N:n
+que 462:q:c 470:vE:v
+qun 462:q:c 183:v:v 440:N:n
+ra 463:r:c 130:a:v
+rai 463:r:c 92:ai:v
+ran 463:r:c 130:a:v 440:N:n
+rang 463:r:c 130:a:v 459:ng:n
+rao 463:r:c 441:ao:v
+re 463:r:c 91:e:v
+rei 463:r:c 100:ei:v
+ren 463:r:c 91:e:v 440:N:n
+reng 463:r:c 91:e:v 459:ng:n
+rer 463:r:c 446:er:v
+ri 463:r:c 452:ir:v
+rong 463:r:c 460:o:v 459:ng:n
+rou 463:r:c 109:ou:v
+ru 463:r:c 156:u:v
+rua 463:r:c 467:ua:v
+ruai 463:r:c 467:ua:v 415:I:v
+ruan 463:r:c 467:ua:v 440:N:n
+ruang 463:r:c 467:ua:v 459:ng:n
+rui 463:r:c 466:uE:v 121:y:c
+run 463:r:c 468:ue:v 440:N:n
+ruo 463:r:c 469:uo:v
+rv 463:r:c 183:v:v
+ryi 463:r:c 103:i:v
+sa 113:s:c 130:a:v
+sai 113:s:c 92:ai:v
+san 113:s:c 130:a:v 440:N:n
+sang 113:s:c 130:a:v 459:ng:n
+sao 113:s:c 441:ao:v
+se 113:s:c 91:e:v
+sei 113:s:c 100:ei:v
+sen 113:s:c 91:e:v 440:N:n
+seng 113:s:c 91:e:v 459:ng:n
+ser 113:s:c 446:er:v
+sha 464:sh:c 130:a:v
+shai 464:sh:c 92:ai:v
+shan 464:sh:c 130:a:v 440:N:n
+shang 464:sh:c 130:a:v 459:ng:n
+shao 464:sh:c 441:ao:v
+she 464:sh:c 91:e:v
+shei 464:sh:c 100:ei:v
+shen 464:sh:c 91:e:v 440:N:n
+sheng 464:sh:c 91:e:v 459:ng:n
+sher 464:sh:c 446:er:v
+shi 464:sh:c 452:ir:v
+shong 464:sh:c 460:o:v 459:ng:n
+shou 464:sh:c 109:ou:v
+shu 464:sh:c 156:u:v
+shua 464:sh:c 467:ua:v
+shuai 464:sh:c 467:ua:v 415:I:v
+shuan 464:sh:c 467:ua:v 440:N:n
+shuang 464:sh:c 467:ua:v 459:ng:n
+shui 464:sh:c 466:uE:v 121:y:c
+shun 464:sh:c 468:ue:v 440:N:n
+shuo 464:sh:c 469:uo:v
+shv 464:sh:c 183:v:v
+shve 464:sh:c 470:vE:v
+shyi 464:sh:c 103:i:v
+si 113:s:c 453:iz:v
+song 113:s:c 460:o:v 459:ng:n
+sou 113:s:c 109:ou:v
+su 113:s:c 156:u:v
+sua 113:s:c 467:ua:v
+suai 113:s:c 467:ua:v 415:I:v
+suan 113:s:c 467:ua:v 440:N:n
+suang 113:s:c 467:ua:v 459:ng:n
+sui 113:s:c 466:uE:v 121:y:c
+sun 113:s:c 468:ue:v 440:N:n
+suo 113:s:c 469:uo:v
+sv 113:s:c 183:v:v
+syi 113:s:c 103:i:v
+ta 465:t:c 130:a:v
+tai 465:t:c 92:ai:v
+tan 465:t:c 130:a:v 440:N:n
+tang 465:t:c 130:a:v 459:ng:n
+tao 465:t:c 441:ao:v
+te 465:t:c 91:e:v
+tei 465:t:c 100:ei:v
+ten 465:t:c 91:e:v 440:N:n
+teng 465:t:c 91:e:v 459:ng:n
+ter 465:t:c 446:er:v
+ti 465:t:c 103:i:v
+tia 465:t:c 450:ia:v
+tian 465:t:c 449:iE:v 440:N:n
+tiang 465:t:c 450:ia:v 459:ng:n
+tiao 465:t:c 450:ia:v 414:U:v
+tie 465:t:c 449:iE:v
+tin 465:t:c 103:i:v 440:N:n
+ting 465:t:c 103:i:v 459:ng:n
+tiong 465:t:c 451:io:v 459:ng:n
+tong 465:t:c 460:o:v 459:ng:n
+tou 465:t:c 109:ou:v
+tu 465:t:c 156:u:v
+tua 465:t:c 467:ua:v
+tuai 465:t:c 467:ua:v 415:I:v
+tuan 465:t:c 467:ua:v 440:N:n
+tuang 465:t:c 467:ua:v 459:ng:n
+tui 465:t:c 466:uE:v 121:y:c
+tun 465:t:c 468:ue:v 440:N:n
+tuo 465:t:c 469:uo:v
+tv 465:t:c 183:v:v
+tve 465:t:c 470:vE:v
+wa 120:w:c 130:a:v
+wai 120:w:c 92:ai:v
+wan 120:w:c 130:a:v 440:N:n
+wang 120:w:c 130:a:v 459:ng:n
+wao 120:w:c 441:ao:v
+we 120:w:c 91:e:v
+wei 120:w:c 100:ei:v
+wen 120:w:c 91:e:v 440:N:n
+weng 120:w:c 91:e:v 459:ng:n
+wer 120:w:c 446:er:v
+wi 120:w:c 103:i:v
+wo 120:w:c 469:uo:v
+wong 120:w:c 460:o:v 459:ng:n
+wou 120:w:c 109:ou:v
+wu 120:w:c 156:u:v
+xi 471:x:c 103:i:v
+xia 471:x:c 450:ia:v
+xian 471:x:c 449:iE:v 440:N:n
+xiang 471:x:c 450:ia:v 459:ng:n
+xiao 471:x:c 450:ia:v 414:U:v
+xie 471:x:c 449:iE:v
+xin 471:x:c 103:i:v 440:N:n
+xing 471:x:c 103:i:v 459:ng:n
+xiong 471:x:c 451:io:v 459:ng:n
+xiu 471:x:c 451:io:v 414:U:v
+xu 471:x:c 183:v:v
+xun 471:x:c 183:v:v 440:N:n
+xuan 471:x:c 470:vE:v 440:N:n
+xue 471:x:c 470:vE:v
+ya 121:y:c 130:a:v
+yai 121:y:c 92:ai:v
+yan 121:y:c 449:iE:v 440:N:n
+yang 121:y:c 130:a:v 459:ng:n
+yao 121:y:c 450:ia:v 414:U:v
+ye 121:y:c 449:iE:v
+yei 121:y:c 100:ei:v
+yi 121:y:c 103:i:v
+yin 121:y:c 103:i:v 440:N:n
+ying 121:y:c 103:i:v 459:ng:n
+yo 121:y:c 460:o:v
+yong 121:y:c 451:io:v 459:ng:n
+you 121:y:c 451:io:v 414:U:v
+yu 121:y:c 183:v:v
+yuan 121:y:c 470:vE:v 440:N:n
+yue 121:y:c 470:vE:v
+yun 121:y:c 183:v:v 440:N:n
+ywu 121:y:c 156:u:v
+za 472:z:c 130:a:v
+zai 472:z:c 92:ai:v
+zan 472:z:c 130:a:v 440:N:n
+zang 472:z:c 130:a:v 459:ng:n
+zao 472:z:c 441:ao:v
+ze 472:z:c 91:e:v
+zei 472:z:c 100:ei:v
+zen 472:z:c 91:e:v 440:N:n
+zeng 472:z:c 91:e:v 459:ng:n
+zer 472:z:c 446:er:v
+zha 473:zh:c 130:a:v
+zhai 473:zh:c 92:ai:v
+zhan 473:zh:c 130:a:v 440:N:n
+zhang 473:zh:c 130:a:v 459:ng:n
+zhao 473:zh:c 441:ao:v
+zhe 473:zh:c 91:e:v
+zhei 473:zh:c 100:ei:v
+zhen 473:zh:c 91:e:v 440:N:n
+zheng 473:zh:c 91:e:v 459:ng:n
+zher 473:zh:c 446:er:v
+zhi 473:zh:c 452:ir:v
+zhong 473:zh:c 460:o:v 459:ng:n
+zhou 473:zh:c 109:ou:v
+zhu 473:zh:c 156:u:v
+zhua 473:zh:c 467:ua:v
+zhuai 473:zh:c 467:ua:v 415:I:v
+zhuan 473:zh:c 467:ua:v 440:N:n
+zhuang 473:zh:c 467:ua:v 459:ng:n
+zhui 473:zh:c 466:uE:v 121:y:c
+zhun 473:zh:c 468:ue:v 440:N:n
+zhuo 473:zh:c 469:uo:v
+zhv 473:zh:c 183:v:v
+zhyi 473:zh:c 103:i:v
+zi 472:z:c 453:iz:v
+zong 472:z:c 460:o:v 459:ng:n
+zou 472:z:c 109:ou:v
+zu 472:z:c 156:u:v
+zua 472:z:c 467:ua:v
+zuai 472:z:c 467:ua:v 415:I:v
+zuan 472:z:c 467:ua:v 440:N:n
+zuang 472:z:c 467:ua:v 459:ng:n
+zui 472:z:c 466:uE:v 121:y:c
+zun 472:z:c 468:ue:v 440:N:n
+zuo 472:z:c 469:uo:v
+zv 472:z:c 183:v:v
+zyi 472:z:c 103:i:v

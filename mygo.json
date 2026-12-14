@@ -1,0 +1,12 @@
+{
+  "name": "Hum Studio",
+  "identifier": "studio.hum.desktop",
+  "slug": "hum-studio",
+  "version": "0.3.1",
+  "out": "build",
+  "resources": ["voices", "THIRD_PARTY_NOTICES.txt", "使用说明.txt"],
+  "resourcesExclude": ["icon.png"],
+  "fileAssociations": [
+    { "ext": ["hum"], "name": "Hum Studio Project" }
+  ]
+}

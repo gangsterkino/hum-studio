@@ -1,0 +1,6 @@
+/build/
+/native/*/.build/
+/Hum Studio.exe
+/voices/**/*.lib
+*.test.exe
+
